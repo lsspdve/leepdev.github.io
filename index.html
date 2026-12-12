@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LSSP &amp; VRDS — Local Audio Stem &amp; Vocal Studio</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+    <div class="wrap nav-bar">
+      <a href="#" class="logo">LSSP <span>DEV BUILD</span></a>
+      <nav class="nav-links">
+        <a href="#lssp">LSSP Studio</a>
+        <a href="#vrds">VRDS Engine</a>
+        <a href="#features">Features</a>
+        <a href="#download">Download</a>
+        <a href="#support">Support</a>
+      </nav>
+      <div class="nav-right">
+        <button type="button" class="btn-lang" id="openLang">&#127760; <span id="curLang">EN</span></button>
+        <a href="#download" class="btn-sm">Download</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div id="lssp" class="hero">
+      <span class="badge">WINDOWS DESKTOP &middot; 100% LOCAL GPU</span>
+      <h1 id="t-hero-title">Local stem separation and vocal re-design in one clean workspace.</h1>
+      <p id="t-hero-desc">
+        LSSP splits tracks into 6+ isolated stems on your own GPU with zero cloud latency, and connects directly to VRDS for pitch tuning, vocal cleanup, and tone shaping.
+      </p>
+      <div class="hero-btns">
+        <a href="#download" class="btn-primary">Download &mdash; Coming Soon</a>
+        <a href="#vrds" class="btn-secondary">Explore VRDS Vocal Engine</a>
+      </div>
+
+      <figure class="shot-box" style="margin:0">
+        <img src="assets/lssp-stem-studio-ui.webp" alt="LSSP Main Studio Screenshot" />
+        <figcaption class="shot-cap">
+          <span>LSSP MAIN STUDIO &mdash; 6+ STEM MIXER &amp; MASTER ANALYZER</span>
+          <span>48KHZ / 24BIT</span>
+        </figcaption>
+      </figure>
+    </div>
+
+    <section id="vrds">
+      <span class="sec-label purple">SERIES 02 &middot; VOCAL WORKSPACE</span>
+      <h2>VRDS — Vocal Re-Design Studio</h2>
+      <p class="sec-desc" id="t-vrds-desc">
+        Send separated vocals straight from LSSP into VRDS. Clean up sibilance and noise, tune pitch with RMVPE, generate harmonies, and sculpt tone with the 9-knob VOXBOX console.
+      </p>
+      <figure class="shot-box" style="margin:0">
+        <img src="assets/vrds-vocal-ui.webp" alt="VRDS Vocal Studio Screenshot" />
+        <figcaption class="shot-cap">
+          <span>VRDS &mdash; 9-KNOB VOXBOX CONSOLE &amp; RMVPE PITCH ENGINE</span>
+          <span>INDEPENDENT MODULE</span>
+        </figcaption>
+      </figure>
+    </section>
+
+    <section id="features">
+      <span class="sec-label">CAPABILITIES &amp; PIPELINE</span>
+      <h2>Built for practical audio workflows.</h2>
+      <p class="sec-desc" id="t-feat-desc">Powered by vetted open-source AI models paired with custom DSP chains and real-time signal telemetry.</p>
+
+      <div class="grid-2">
+        <div class="card">
+          <h3>6+ Multi-Stem Separation</h3>
+          <p id="t-f1">Isolate vocals, chorus, drums, bass, guitar, and piano with instant Mute/Solo controls and Analog Glue bus processing.</p>
+        </div>
+        <div class="card">
+          <h3>9-Knob VOXBOX Console</h3>
+          <p id="t-f2">Shape vocal presence directly using Warm, Clarity, Air, Sib, Gate, Comp, Width, Space, and Harm controls.</p>
+        </div>
+        <div class="card">
+          <h3>RMVPE Pitch &amp; Harmony</h3>
+          <p id="t-f3">Accurate pitch extraction, AI voice model conversion with timbre protection, and automatic harmony generation.</p>
+        </div>
+        <div class="card">
+          <h3>Real-Time Master Telemetry</h3>
+          <p id="t-f4">Monitor LUFS, True Peak, stereo correlation, BPM, musical key, and live CPU/GPU usage inside the workspace.</p>
+        </div>
+      </div>
+
+      <div class="steps">
+        <div class="step"><b>01</b><span>Import</span><small id="t-s1">Load local audio &amp; auto-detect BPM/Key</small></div>
+        <div class="step"><b>02</b><span>Separate</span><small id="t-s2">Extract 6+ stems via local GPU</small></div>
+        <div class="step"><b>03</b><span>Re-Design</span><small id="t-s3">Tune &amp; shape vocals in VRDS</small></div>
+        <div class="step"><b>04</b><span>Export</span><small id="t-s4">Render stem ZIPs or master mixdown</small></div>
+      </div>
+    </section>
+
+    <section id="download">
+      <div class="dl-box">
+        <div>
+          <span class="sec-label">RELEASE &amp; TRANSPARENCY</span>
+          <h2>Ready when it's solid.</h2>
+          <p class="sec-desc" id="t-dl-desc" style="margin-bottom:20px">
+            Currently wrapping up the first Windows desktop build. LSSP and VRDS integrate open-source audio libraries and strictly follow all upstream license and attribution notices.
+          </p>
+          <span class="btn-secondary" style="display:inline-block;opacity:.7">Windows Build &mdash; Coming Soon</span>
+        </div>
+        <div class="meta-list">
+          <div><span>Platform</span><b>Windows 10 / 11 (64-bit)</b></div>
+          <div><span>Hardware</span><b>NVIDIA / Local GPU</b></div>
+          <div><span>Suite</span><b>LSSP + VRDS</b></div>
+          <div><span>Licenses</span><b>Open-Source Compliant</b></div>
+        </div>
+      </div>
+      <p class="notice">* Built on open-source innovation. All third-party model licenses and copyright notices are included in the distribution.</p>
+    </section>
+
+    <section id="support" style="border-bottom:0">
+      <span class="sec-label">SUPPORT DEVELOPMENT</span>
+      <h2>Keep independent audio tools growing.</h2>
+      <p class="sec-desc" id="t-sup-desc">
+        LSSP and VRDS are independently engineered without subscription paywalls. Your support directly funds GPU testing, DSP research, and ongoing updates.
+      </p>
+
+      <div class="support-grid">
+        <div class="tier">
+          <div>
+            <span class="tier-tag">TIER 01</span>
+            <h3>Coffee &amp; Late-Night Coding</h3>
+            <span class="price">$5 / One-time</span>
+            <p id="t-tier1">Fuel late-night debugging and UI polish for upcoming beta releases.</p>
+          </div>
+          <a href="#" class="tier-btn">Buy a Coffee &rarr;</a>
+        </div>
+
+        <div class="tier featured">
+          <div>
+            <span class="tier-tag">TIER 02 &middot; POPULAR</span>
+            <h3>Studio Backer</h3>
+            <span class="price">$15 / Month</span>
+            <p id="t-tier2">Support continuous DSP engineering, early test builds, and priority feature feedback.</p>
+          </div>
+          <a href="#" class="tier-btn">Become a Backer &rarr;</a>
+        </div>
+
+        <div class="tier">
+          <div>
+            <span class="tier-tag">TIER 03</span>
+            <h3>GPU &amp; Model Research</h3>
+            <span class="price">$50+ / Sponsor</span>
+            <p id="t-tier3">Directly fund local GPU hardware benchmarks, model optimization, and open-source integration.</p>
+          </div>
+          <a href="#" class="tier-btn">Sponsor Project &rarr;</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <span>LSSP &amp; VRDS PROJECT &mdash; INDEPENDENT AUDIO TOOLS</span>
+    <span>&copy; <span id="yr"></span> LSSP</span>
+  </footer>
+
+  <div class="modal-bg" id="langModal">
+    <div class="modal">
+      <h3>Language / 언어 설정</h3>
+      <button type="button" class="modal-opt active" data-lang="EN"><span>English</span><b>&#10003;</b></button>
+      <button type="button" class="modal-opt" data-lang="KO"><span>한국어 (Korean)</span><b></b></button>
+    </div>
+  </div>
+
+  <script src="js/lang-ko.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

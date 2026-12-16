@@ -89,3 +89,6 @@ footer{padding:32px 0;font:12px var(--mono);color:var(--muted);display:flex;just
 @media(max-width:768px){.nav-links{display:none}.grid-2,.dl-box,.support-grid,.spec-grid-3,.knob-grid{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}.tech-table th{width:36%}.card-thumb:hover{transform:scale(1.15);transform-origin:center center!important}}
 @media(max-width:480px){.steps{grid-template-columns:1fr}}
 .shot-box video.shot-video{width:100%;display:block;border-radius:6px 6px 0 0}
+
+body{-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none}
+img,video{-webkit-user-drag:none;user-drag:none;pointer-events:none}
